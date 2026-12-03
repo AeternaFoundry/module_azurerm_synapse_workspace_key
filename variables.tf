@@ -15,6 +15,6 @@ EOT
     synapse_workspace_id                = string
     customer_managed_key_versionless_id = optional(string)
   }))
-  # Note: 4 additional provider-side validators are enforced at apply time but not mirrored as validation{} blocks here (bespoke or non-mechanically-translatable).
+  # Note: 3 additional provider-side validators are enforced at apply time but not mirrored as validation{} blocks here (bespoke or non-mechanically-translatable).
 }
 
